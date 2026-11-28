@@ -1,0 +1,13 @@
+Task 5
+
+1. The sections of the website that are restricted for crawling are paths such as /w/, /api/, /trap/, 
+and special pages beginning with /wiki/Special:. It also lists specific administrative pages that should not be crawled, 
+including deletion discussions, spam-related pages, and copyright-problem pages.
+
+2. Wikipedia has rules for specific user agents. For example, MJ12bot, UbiCrawler, 
+wget, and WebReaper are disallowed from crawling the site. SemrushBot is given a crawl delay of five seconds. User-agent: *
+section contains general rules that apply to other crawlers
+
+3. Websites use robots.txt to communicate which parts of their sites automated crawlers should or should not access. This protects 
+websites from bots overwhelming websites with too many requests, and protect certain pages from crawling and trafficking. 
+Following robots.txt is an important part of ethical scraping because it shows respect for a website's preferences and resources.
