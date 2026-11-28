@@ -1,0 +1,7 @@
+One challenge was figuring out how to select only the ten vulnerability links 
+instead of collecting every link on the OWASP website.The page contains many other links, 
+so using a general link selector would return unrelated information.
+
+I resolved this by using XPath to locate the heading "Introducing the OWASP Top 10:2025" and then select the links in the unordered list 
+immediately after that heading. I also used WebDriverWait so Selenium waits for the relevant page content to load before trying to find the links. 
+Finally, I checked the printed list and the CSV file to make sure the titles and links were saved.
